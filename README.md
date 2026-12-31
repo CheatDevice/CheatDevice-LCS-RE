@@ -2,8 +2,6 @@
 
 <h1>LCS Cheat Device Reverse Engineered</h1>
 
----
-
 <div>
 <img src="./.github/pictures/cdlcs.png" alt="CheatDevice LCS v1.0g" width="45%"/>
 <img src="./.github/pictures/cdlcs2.jpg" alt="CheatDevice LCS v1.0g" width="45%"/>
