@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735368Z
+addr = 0xb7fc
+size = 0x30
+name = "__make_dp"
+
+[header]
+name = "__make_dp"
+addr = 0xb7fc
+
+[header.args]

@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735346Z
+addr = 0x5f50
+size = 0xac
+name = "FUN_00005f50"
+
+[header]
+name = "FUN_00005f50"
+addr = 0x5f50
+
+[header.args]

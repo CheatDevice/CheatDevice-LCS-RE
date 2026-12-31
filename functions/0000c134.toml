@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735429Z
+addr = 0xc134
+size = 0x8
+name = "sceKernelGetBlockHeadAddr"
+
+[header]
+name = "sceKernelGetBlockHeadAddr"
+addr = 0xc134
+
+[header.args]

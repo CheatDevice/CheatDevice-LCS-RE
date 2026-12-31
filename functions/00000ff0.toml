@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735223Z
+addr = 0xff0
+size = 0x44
+name = "skipwhitespace"
+
+[header]
+name = "skipwhitespace"
+addr = 0xff0
+
+[header.args]

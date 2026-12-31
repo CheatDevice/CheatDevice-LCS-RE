@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735353Z
+addr = 0xab84
+size = 0x48
+name = "__extendsfdf2"
+
+[header]
+name = "__extendsfdf2"
+addr = 0xab84
+
+[header.args]

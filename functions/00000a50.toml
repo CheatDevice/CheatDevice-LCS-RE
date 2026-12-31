@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735183Z
+addr = 0xa50
+size = 0x70
+name = "fastsqrt"
+
+[header]
+name = "fastsqrt"
+addr = 0xa50
+
+[header.args]

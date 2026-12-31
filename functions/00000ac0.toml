@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735185Z
+addr = 0xac0
+size = 0x10
+name = "getstack"
+
+[header]
+name = "getstack"
+addr = 0xac0
+
+[header.args]

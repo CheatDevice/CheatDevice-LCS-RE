@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735386Z
+addr = 0xc07c
+size = 0x8
+name = "sceCtrlSetSamplingCycle"
+
+[header]
+name = "sceCtrlSetSamplingCycle"
+addr = 0xc07c
+
+[header.args]

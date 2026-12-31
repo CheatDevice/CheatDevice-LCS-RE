@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735355Z
+addr = 0xabcc
+size = 0x354
+name = "_fpadd_parts"
+
+[header]
+name = "_fpadd_parts"
+addr = 0xabcc
+
+[header.args]

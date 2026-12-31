@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735170Z
+addr = 0x7a8
+size = 0x2c
+name = "getOriginalGameVersionAddress"
+
+[header]
+name = "getOriginalGameVersionAddress"
+addr = 0x7a8
+
+[header.args]

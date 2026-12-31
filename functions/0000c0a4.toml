@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735395Z
+addr = 0xc0a4
+size = 0x8
+name = "sceIoRead"
+
+[header]
+name = "sceIoRead"
+addr = 0xc0a4
+
+[header.args]

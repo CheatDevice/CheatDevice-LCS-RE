@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735374Z
+addr = 0xb970
+size = 0x2c
+name = "__make_fp"
+
+[header]
+name = "__make_fp"
+addr = 0xb970
+
+[header.args]

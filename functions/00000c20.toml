@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735206Z
+addr = 0xc20
+size = 0x74
+name = "printf"
+
+[header]
+name = "printf"
+addr = 0xc20
+
+[header.args]

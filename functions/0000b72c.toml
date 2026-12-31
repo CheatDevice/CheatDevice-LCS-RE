@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735367Z
+addr = 0xb72c
+size = 0xd0
+name = "__fixdfsi"
+
+[header]
+name = "__fixdfsi"
+addr = 0xb72c
+
+[header.args]

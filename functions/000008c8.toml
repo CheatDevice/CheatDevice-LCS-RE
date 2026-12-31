@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735174Z
+addr = 0x8c8
+size = 0x74
+name = "sinDeg"
+
+[header]
+name = "sinDeg"
+addr = 0x8c8
+
+[header.args]

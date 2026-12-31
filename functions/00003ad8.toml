@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735305Z
+addr = 0x3ad8
+size = 0xbc
+name = "FUN_00003ad8"
+
+[header]
+name = "FUN_00003ad8"
+addr = 0x3ad8
+
+[header.args]

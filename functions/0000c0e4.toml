@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735410Z
+addr = 0xc0e4
+size = 0x8
+name = "sceKernelDelayThread"
+
+[header]
+name = "sceKernelDelayThread"
+addr = 0xc0e4
+
+[header.args]

@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735216Z
+addr = 0xf20
+size = 0x10
+name = "isdigit"
+
+[header]
+name = "isdigit"
+addr = 0xf20
+
+[header.args]

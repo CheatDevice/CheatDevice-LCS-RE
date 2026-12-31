@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735365Z
+addr = 0xb6a4
+size = 0x88
+name = "__ltdf2"
+
+[header]
+name = "__ltdf2"
+addr = 0xb6a4
+
+[header.args]

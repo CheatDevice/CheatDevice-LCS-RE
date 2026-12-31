@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735419Z
+addr = 0xc10c
+size = 0x8
+name = "sceKernelGetThreadmanIdList"
+
+[header]
+name = "sceKernelGetThreadmanIdList"
+addr = 0xc10c
+
+[header.args]

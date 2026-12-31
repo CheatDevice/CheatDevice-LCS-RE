@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735383Z
+addr = 0xc06c
+size = 0x8
+name = "sceDisplayGetFrameBuf"
+
+[header]
+name = "sceDisplayGetFrameBuf"
+addr = 0xc06c
+
+[header.args]

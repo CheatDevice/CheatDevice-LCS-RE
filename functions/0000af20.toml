@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735356Z
+addr = 0xaf20
+size = 0x78
+name = "__subdf3"
+
+[header]
+name = "__subdf3"
+addr = 0xaf20
+
+[header.args]

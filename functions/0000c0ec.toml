@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735412Z
+addr = 0xc0ec
+size = 0x8
+name = "sceKernelCreateThread"
+
+[header]
+name = "sceKernelCreateThread"
+addr = 0xc0ec
+
+[header.args]

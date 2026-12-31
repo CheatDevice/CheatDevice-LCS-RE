@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735198Z
+addr = 0xb70
+size = 0x28
+name = "strcat"
+
+[header]
+name = "strcat"
+addr = 0xb70
+
+[header.args]

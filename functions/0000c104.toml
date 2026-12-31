@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735417Z
+addr = 0xc104
+size = 0x8
+name = "sceKernelReferThreadStatus"
+
+[header]
+name = "sceKernelReferThreadStatus"
+addr = 0xc104
+
+[header.args]

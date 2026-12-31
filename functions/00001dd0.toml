@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735268Z
+addr = 0x1dd0
+size = 0x194
+name = "ftoa"
+
+[header]
+name = "ftoa"
+addr = 0x1dd0
+
+[header.args]

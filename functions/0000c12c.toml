@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735427Z
+addr = 0xc12c
+size = 0x8
+name = "sceKernelFreePartitionMemory"
+
+[header]
+name = "sceKernelFreePartitionMemory"
+addr = 0xc12c
+
+[header.args]

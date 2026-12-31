@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735370Z
+addr = 0xb82c
+size = 0x68
+name = "__truncdfsf2"
+
+[header]
+name = "__truncdfsf2"
+addr = 0xb82c
+
+[header.args]

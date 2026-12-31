@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735218Z
+addr = 0xf30
+size = 0x5c
+name = "ishexdigit"
+
+[header]
+name = "ishexdigit"
+addr = 0xf30
+
+[header.args]

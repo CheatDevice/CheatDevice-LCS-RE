@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735329Z
+addr = 0x4e78
+size = 0x194
+name = "FUN_00004e78"
+
+[header]
+name = "FUN_00004e78"
+addr = 0x4e78
+
+[header.args]

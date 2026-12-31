@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735208Z
+addr = 0xc94
+size = 0x30
+name = "rand"
+
+[header]
+name = "rand"
+addr = 0xc94
+
+[header.args]

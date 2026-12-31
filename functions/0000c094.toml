@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735392Z
+addr = 0xc094
+size = 0x8
+name = "sceIoClose"
+
+[header]
+name = "sceIoClose"
+addr = 0xc094
+
+[header.args]

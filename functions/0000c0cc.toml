@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735405Z
+addr = 0xc0cc
+size = 0x8
+name = "sceIoMkdir"
+
+[header]
+name = "sceIoMkdir"
+addr = 0xc0cc
+
+[header.args]

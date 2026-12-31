@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735384Z
+addr = 0xc074
+size = 0x8
+name = "sceDisplayWaitVblankStart"
+
+[header]
+name = "sceDisplayWaitVblankStart"
+addr = 0xc074
+
+[header.args]

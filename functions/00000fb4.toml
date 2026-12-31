@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735221Z
+addr = 0xfb4
+size = 0x3c
+name = "strtolower"
+
+[header]
+name = "strtolower"
+addr = 0xfb4
+
+[header.args]

@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735351Z
+addr = 0xab7c
+size = 0x8
+name = "module_stop"
+
+[header]
+name = "module_stop"
+addr = 0xab7c
+
+[header.args]

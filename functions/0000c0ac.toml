@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735397Z
+addr = 0xc0ac
+size = 0x8
+name = "sceIoWrite"
+
+[header]
+name = "sceIoWrite"
+addr = 0xc0ac
+
+[header.args]

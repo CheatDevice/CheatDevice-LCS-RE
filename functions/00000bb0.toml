@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735202Z
+addr = 0xbb0
+size = 0x24
+name = "memset"
+
+[header]
+name = "memset"
+addr = 0xbb0
+
+[header.args]

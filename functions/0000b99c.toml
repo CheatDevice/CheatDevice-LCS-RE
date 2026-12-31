@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735376Z
+addr = 0xb99c
+size = 0x2bc
+name = "__pack_d"
+
+[header]
+name = "__pack_d"
+addr = 0xb99c
+
+[header.args]

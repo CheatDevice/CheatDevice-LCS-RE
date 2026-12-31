@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735239Z
+addr = 0x1764
+size = 0x22c
+name = "print"
+
+[header]
+name = "print"
+addr = 0x1764
+
+[header.args]

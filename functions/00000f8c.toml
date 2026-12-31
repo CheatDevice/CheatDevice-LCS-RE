@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735220Z
+addr = 0xf8c
+size = 0x28
+name = "tolower"
+
+[header]
+name = "tolower"
+addr = 0xf8c
+
+[header.args]

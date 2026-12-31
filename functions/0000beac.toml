@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735381Z
+addr = 0xbeac
+size = 0x1c0
+name = "__pack_f"
+
+[header]
+name = "__pack_f"
+addr = 0xbeac
+
+[header.args]

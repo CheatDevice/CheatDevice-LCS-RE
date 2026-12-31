@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735379Z
+addr = 0xbd88
+size = 0x124
+name = "__fpcmp_parts_d"
+
+[header]
+name = "__fpcmp_parts_d"
+addr = 0xbd88
+
+[header.args]

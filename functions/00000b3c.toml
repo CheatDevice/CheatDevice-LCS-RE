@@ -1,0 +1,10 @@
+last_change = 2026-12-31T00:46:14.735196Z
+addr = 0xb3c
+size = 0x34
+name = "stnpcpy"
+
+[header]
+name = "stnpcpy"
+addr = 0xb3c
+
+[header.args]
