@@ -1,0 +1,46 @@
+last_change = 2026-12-31T00:46:59.774207Z
+scope = ""
+name = "PspModuleInfo"
+size = 0x34
+
+[members.0x0]
+name = "flags"
+offset = 0x0
+type = "uint"
+size = 0x4
+
+[members.0x4]
+name = "name"
+offset = 0x4
+type = "char[28]"
+size = 0x1c
+
+[members.0x20]
+name = "gp"
+offset = 0x20
+type = "void *"
+size = 0x4
+
+[members.0x24]
+name = "exports"
+offset = 0x24
+type = "void *"
+size = 0x4
+
+[members.0x28]
+name = "exp_end"
+offset = 0x28
+type = "void *"
+size = 0x4
+
+[members.0x2c]
+name = "imports"
+offset = 0x2c
+type = "void *"
+size = 0x4
+
+[members.0x30]
+name = "imp_end"
+offset = 0x30
+type = "void *"
+size = 0x4

@@ -1,0 +1,40 @@
+last_change = 2026-12-31T00:46:59.775108Z
+scope = ""
+name = "PspModuleExport"
+size = 0x10
+
+[members.0x0]
+name = "name"
+offset = 0x0
+type = "char *"
+size = 0x4
+
+[members.0x4]
+name = "flags"
+offset = 0x4
+type = "uint"
+size = 0x4
+
+[members.0x8]
+name = "entry_len"
+offset = 0x8
+type = "byte"
+size = 0x1
+
+[members.0x9]
+name = "var_count"
+offset = 0x9
+type = "byte"
+size = 0x1
+
+[members.0xa]
+name = "func_count"
+offset = 0xa
+type = "ushort"
+size = 0x2
+
+[members.0xc]
+name = "exports"
+offset = 0xc
+type = "uint *"
+size = 0x4
